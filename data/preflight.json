@@ -1,0 +1,13 @@
+{
+  "recorded": "2026-11-30T11:52:53.185520+00:00",
+  "released_query_pair_outcomes_generated": 0,
+  "author_annotations_replayed": 1000,
+  "native_annotation_counts_match": true,
+  "pairs": 455,
+  "controls": 64,
+  "schemas": 20,
+  "supported_schema_singleton_constructors": 17,
+  "source_unsupported_schemas": 3,
+  "authored_tests_passed": 23,
+  "scope": "Before prospective witness scoring; source-schema and authored-query checks only. No source rows or declarations removed/repaired."
+}

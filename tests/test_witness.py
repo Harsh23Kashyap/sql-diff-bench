@@ -104,5 +104,13 @@ class WitnessContracts(unittest.TestCase):
         self.assertEqual(ranked['rows'],[[1],[2]])
         self.assertTrue(witness.differs(ranked,limited));c.close()
 
+    def test_overlapping_composite_foreign_keys_share_the_join_attribute(self):
+        s=schema('CREATE TABLE people(id TEXT,region TEXT,PRIMARY KEY(id,region)); CREATE TABLE product(id TEXT,region TEXT,PRIMARY KEY(id,region)); CREATE TABLE sale(id INT PRIMARY KEY,person TEXT,product TEXT,region TEXT,FOREIGN KEY(person,region) REFERENCES people(id,region),FOREIGN KEY(product,region) REFERENCES product(id,region));')
+        pair={'identity':'authored-overlap','original':'SELECT id FROM sale','corrected':'SELECT id FROM sale'}
+        for index in (1,2):
+            value=witness.candidate_rows(s,pair,'scheduled',0,index)
+            c=witness.create_database(s,value['rows'])
+            self.assertEqual(c.execute('PRAGMA foreign_key_check').fetchall(),[]);c.close()
+
 
 if __name__=='__main__':unittest.main()

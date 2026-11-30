@@ -58,22 +58,47 @@ def candidate_rows(schema,pair,arm,replicate,attempt):
     elif mode in ('pair','nulls','repeat_two','low','high'):counts=[2]*len(tables)
     else:counts=[rng.randrange(4) for table in tables]
     number_domain,text_domain=domains(pair['original'],pair['corrected'])
+    by_name={table['name'].casefold():table for table in tables}
+    parents={};identity_columns=[]
+    def root(node):
+        parents.setdefault(node,node)
+        if parents[node]!=node:parents[node]=root(parents[node])
+        return parents[node]
+    for table in tables:
+        for column in table['columns']:
+            node=(table['name'].casefold(),column[1].casefold());root(node)
+            if column[5]:identity_columns.append((table,column))
+        for fk in table['foreign_keys']:
+            target=by_name[fk[2].casefold()]
+            pk=sorted([c for c in target['columns'] if c[5]],key=lambda c:c[5])
+            target_name=fk[4] if fk[4] is not None else pk[fk[1]][1]
+            child_root=root((table['name'].casefold(),fk[3].casefold()))
+            target_root=root((target['name'].casefold(),target_name.casefold()))
+            if child_root!=target_root:parents[child_root]=target_root
+            identity_columns.extend((target,c) for c in target['columns'] if c[1].casefold()==target_name.casefold())
+    components=defaultdict(list)
+    for table,column in identity_columns:components[root((table['name'].casefold(),column[1].casefold()))].append((table,column))
+    key_pools={}
+    for component,members in components.items():
+        hard_integer=any(column[2].strip().upper()=='INTEGER' and column[5] and sum(bool(c[5]) for c in table['columns'])==1 for table,column in members)
+        if hard_integer:pool=sorted({int(v) for v in number_domain if int(v)==v})
+        elif all(numeric(column[2]) for table,column in members):pool=number_domain
+        else:pool=text_domain
+        size=max((count for table,count in zip(tables,counts) if any(root((table['name'].casefold(),c[1].casefold()))==component for c in table['columns'])),default=0)
+        key_pools[component]=rng.sample(pool,size)
     rows={}
     for table,count in zip(tables,counts):
         records=[]
         key_values={}
         for column in table['columns']:
-            if not column[5]:continue
-            pool=number_domain if numeric(column[2]) else text_domain
-            if column[2].strip().upper()=='INTEGER':
-                pool=sorted({int(value) for value in pool if isinstance(value,(int,float)) and int(value)==value})
-            key_values[column[0]]=rng.sample(pool,count)
+            component=root((table['name'].casefold(),column[1].casefold()))
+            if component in key_pools:key_values[column[0]]=key_pools[component]
         for index in range(count):
             record=[]
             for column in table['columns']:
                 _,name,declaration,notnull,default,pk=column
                 domain=number_domain if numeric(declaration) else text_domain
-                if pk:value=key_values[column[0]][index]
+                if column[0] in key_values:value=key_values[column[0]][index]
                 elif mode=='nulls' and not notnull:value=None
                 elif mode in ('repeat_two','repeat_three','low'):value=domain[0]
                 elif mode=='high':value=domain[-1]
@@ -82,21 +107,33 @@ def candidate_rows(schema,pair,arm,replicate,attempt):
                 record.append(value)
             records.append(record)
         rows[table['name']]=records
-    by_name={table['name'].casefold():table for table in tables}
     assignments=[]
     for table in tables:
         groups=defaultdict(list)
         for fk in table['foreign_keys']:groups[fk[0]].append(fk)
         columns={column[1].casefold():i for i,column in enumerate(table['columns'])}
         for record in rows[table['name']]:
-            for group in groups.values():
+            clusters=[]
+            for group_id,group in groups.items():
+                names={fk[3].casefold() for fk in group}
+                matches=[cluster for cluster in clusters if cluster['columns'] & names]
+                merged={'groups':[group_id],'columns':set(names)}
+                for cluster in matches:
+                    merged['groups'].extend(cluster['groups']);merged['columns'].update(cluster['columns']);clusters.remove(cluster)
+                clusters.append(merged)
+            chosen={}
+            for cluster in clusters:
+                available=[rows[by_name[groups[group_id][0][2].casefold()]['name']] for group_id in cluster['groups']]
+                slot=rng.randrange(min(map(len,available))) if all(available) else None
+                for group_id,records in zip(cluster['groups'],available):chosen[group_id]=records[slot] if slot is not None else None
+            for group_id,group in groups.items():
                 group=sorted(group,key=lambda fk:fk[1])
                 parent=by_name.get(group[0][2].casefold())
                 if parent is None:raise ValueError('Missing declared parent table')
                 choices=rows[parent['name']]
                 parent_columns={column[1].casefold():i for i,column in enumerate(parent['columns'])}
                 parent_pk=sorted([column for column in parent['columns'] if column[5]],key=lambda column:column[5])
-                parent_record=rng.choice(choices) if choices else None
+                parent_record=chosen[group_id]
                 links=[]
                 for fk in group:
                     child_index=columns[fk[3].casefold()]
