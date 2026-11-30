@@ -1,0 +1,16 @@
+{
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "sqlite": "3.53.4",
+  "dependencies": "Python standard library only; no model/provider client or solver service invoked.",
+  "query_limits": {
+    "progress_callback_interval": 100,
+    "max_progress_callbacks": 5000,
+    "max_result_rows": 2048,
+    "max_value_length": 262144,
+    "max_sql_length": 65536,
+    "max_columns": 128,
+    "max_compound_select": 64,
+    "max_expression_depth": 128,
+    "max_vdbe_ops": 50000
+  }
+}

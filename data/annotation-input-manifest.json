@@ -1,0 +1,30 @@
+{
+  "commit": "651401923af77db68f7f32b060f57da1b8e1e444",
+  "files": [
+    {
+      "path": "data/spider/opt/train_sampled_all.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/opt/train_sampled_all.json",
+      "bytes": 198801,
+      "sha256": "c502bfe3de8d4e29a7150919f9318129e11ec4e3c63c9d9523e2fd41e5d7b111"
+    },
+    {
+      "path": "data/bird/opt/train_sampled_all.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/opt/train_sampled_all.json",
+      "bytes": 298399,
+      "sha256": "fa93ad8f4bfaa8035c578380f91813aeaf95fc06cd9955222b94c12951f4ca88"
+    },
+    {
+      "path": "data/spider/tables.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/tables.json",
+      "bytes": 885591,
+      "sha256": "fc69dacf57411349af82a049991f524365cd35033ae2e6b74e3d7093bf9899d2"
+    },
+    {
+      "path": "data/bird/tables.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/tables.json",
+      "bytes": 884435,
+      "sha256": "e78531b89aeab5ecf811cd69bd0d02759fb05d007b9efcd18105746fafedf78b"
+    }
+  ],
+  "scope": "Released annotated samples and schema metadata; no benchmark outcomes generated."
+}

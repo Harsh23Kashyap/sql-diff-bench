@@ -1,0 +1,414 @@
+{
+  "commit": "651401923af77db68f7f32b060f57da1b8e1e444",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14043,
+      "sha256": "fb1d30b9fa2d48d5f78a7e07b5ed0647e4ccb6a1c5d6de5aceccf38dfc71e97b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/README.md"
+    },
+    {
+      "path": "click_to_run/dataset_refine.sh",
+      "bytes": 3294,
+      "sha256": "06cc048757bacad06dc6d87d6d25850d99035ce2ef57277c6c39f89b5015d85a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/dataset_refine.sh"
+    },
+    {
+      "path": "click_to_run/dataset_refine_baseline.sh",
+      "bytes": 1200,
+      "sha256": "21c3863ab396b5196ed0c5e278b044b9a0bd239e6e23886bd270e4df0ca9fa96",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/dataset_refine_baseline.sh"
+    },
+    {
+      "path": "click_to_run/dataset_refine_eval.sh",
+      "bytes": 1401,
+      "sha256": "5017f229c35ddc7226e327e77263443dc31d413c5706b3907a34e0747fd76b9f",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/dataset_refine_eval.sh"
+    },
+    {
+      "path": "click_to_run/dataset_refine_view_progress.sh",
+      "bytes": 3554,
+      "sha256": "c99113674b6e42e4ddd596083e6d6098faf758ff848461b7914be0e8d5f3baf4",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/dataset_refine_view_progress.sh"
+    },
+    {
+      "path": "click_to_run/err_study.sh",
+      "bytes": 348,
+      "sha256": "ecafada6f8e2f3105f42f3af2440a015d2e80959937ef3e88a6e12dc761888ac",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/err_study.sh"
+    },
+    {
+      "path": "click_to_run/inference_accuracy_eval.sh",
+      "bytes": 2917,
+      "sha256": "1898644c732d0e7fcd40eacb485149f08395efa598e3f70f4cee3de4842aeb0c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/inference_accuracy_eval.sh"
+    },
+    {
+      "path": "click_to_run/inference_optimize.sh",
+      "bytes": 2297,
+      "sha256": "a9e41c38e2e3f013129c77a3cbc301978c4a7e02736c539a5ac8fa4c1b49f687",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/inference_optimize.sh"
+    },
+    {
+      "path": "click_to_run/inference_optimize_baseline.sh",
+      "bytes": 1994,
+      "sha256": "a2d5bc4ce39c6b37695fb3daafe820cf0403094ec9aefc68c7babc2b41606f39",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/inference_optimize_baseline.sh"
+    },
+    {
+      "path": "click_to_run/nl_exec.sh",
+      "bytes": 1022,
+      "sha256": "05cca2d92adf06c56635e59f8da2e8d8101e43754f418bf0b5df1bc80ac4732d",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/nl_exec.sh"
+    },
+    {
+      "path": "click_to_run/nl_exec_enterprise_db.sh",
+      "bytes": 2251,
+      "sha256": "4ce524d5cb24f1acd2478e3c4114ac2416ee9a3bc644d8a887b15acf92cf1f3b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/click_to_run/nl_exec_enterprise_db.sh"
+    },
+    {
+      "path": "dataset_refine.py",
+      "bytes": 19550,
+      "sha256": "48dd2dd4100f001b8999c4514cfcbc09932185c37ae26c796eeefcf439540797",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/dataset_refine.py"
+    },
+    {
+      "path": "dataset_refine_eval.py",
+      "bytes": 9687,
+      "sha256": "cd7fb9ee04b3710faedaaac35e64571b3360d964f8dc84bfa54e6401d5c37246",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/dataset_refine_eval.py"
+    },
+    {
+      "path": "inference_accuracy_eval.py",
+      "bytes": 11423,
+      "sha256": "cd9970f857c332dfb81b485217c97a06b05a7cfce5acd30eef143aa246e6a59f",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/inference_accuracy_eval.py"
+    },
+    {
+      "path": "inference_optimize.py",
+      "bytes": 7248,
+      "sha256": "e94b616fecd096e4ccb678e4160d10ce3691df62bb9354a394a6c1c7cd8ec6e0",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/inference_optimize.py"
+    },
+    {
+      "path": "llm_consistency_baseline.py",
+      "bytes": 17002,
+      "sha256": "0d17e62ac487d714c00c7e915bf932ee8b2bf169bf589e60501ed7e797928000",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/llm_consistency_baseline.py"
+    },
+    {
+      "path": "nl_exec_microbench.py",
+      "bytes": 7624,
+      "sha256": "1aaca89a19c6e700640cda79a4dc9d55cba4b5d6eb68c818f83d279624cfe15b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/nl_exec_microbench.py"
+    },
+    {
+      "path": "nl_exec_microbench_sql.py",
+      "bytes": 4069,
+      "sha256": "4746df4935204d1f62eeaf57a472b00980fc5c5158825bd1279ec4f66406c173",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/nl_exec_microbench_sql.py"
+    },
+    {
+      "path": "nltk_downloader.py",
+      "bytes": 63,
+      "sha256": "e1268950295e87f9bbf39cb6b3048bdd5b7d81b26ddf303fc25ca4524f7d1d4b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/nltk_downloader.py"
+    },
+    {
+      "path": "python_scripts/accuracy_figure.py",
+      "bytes": 5268,
+      "sha256": "85516be8afb79caa511a58c833b3aa117aac4d7b7b0d95fb751eb2c9e69a058c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/accuracy_figure.py"
+    },
+    {
+      "path": "python_scripts/analyze_candidate_gen.py",
+      "bytes": 3944,
+      "sha256": "6d524fb877fe693f6a18c77dea5afee10a788284141218a098d70193f90671c3",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/analyze_candidate_gen.py"
+    },
+    {
+      "path": "python_scripts/analyze_inconsistency_number_per_nlq_and_sql_length.py",
+      "bytes": 5983,
+      "sha256": "81af99f496a48d35283b88529e4ddc4b01d010c329a179471314648d47a3fb1c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/analyze_inconsistency_number_per_nlq_and_sql_length.py"
+    },
+    {
+      "path": "python_scripts/consistency_check_and_error_fixing.py",
+      "bytes": 2465,
+      "sha256": "6838e47fc52e0304dfd4aea6ddb5b14cac56e32075cbefb9dff870becca643f3",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/consistency_check_and_error_fixing.py"
+    },
+    {
+      "path": "python_scripts/error_cases_of_top_3_models.py",
+      "bytes": 2676,
+      "sha256": "6f33adfe41694d8f9c167cb6b7b2cd168ee2b3c3faa04472ccaa914b0fd804be",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/error_cases_of_top_3_models.py"
+    },
+    {
+      "path": "python_scripts/error_rate_in_sampled_schemas.py",
+      "bytes": 3656,
+      "sha256": "7044caf0fc2e571b651423b6b7fafe919d14e575344df8c7b9a9e463598d1045",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/error_rate_in_sampled_schemas.py"
+    },
+    {
+      "path": "python_scripts/nl_execution_accuracy_for_the_sampled_correct_training_cases.py",
+      "bytes": 1082,
+      "sha256": "6bfa6bb8a8dc8ecc751f0224c697a726f5b3302882dc5d82fd3dc0e1cba1597c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/nl_execution_accuracy_for_the_sampled_correct_training_cases.py"
+    },
+    {
+      "path": "python_scripts/sql_error_rate.py",
+      "bytes": 7608,
+      "sha256": "823ff481ca1a0b28b4edd816c7f9f75ab5ae3e583aef4abd08df2f9bfc3678bd",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/sql_error_rate.py"
+    },
+    {
+      "path": "python_scripts/sql_jaccard_similarity.py",
+      "bytes": 8034,
+      "sha256": "8fd7eb23ce54065c4e17b75f722146ff807a395f1bcd103e4223fa95d8e00e7a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/sql_jaccard_similarity.py"
+    },
+    {
+      "path": "python_scripts/utils/stat_utils.py",
+      "bytes": 7331,
+      "sha256": "17cb2c08c32c4007e9ff63dba582e2d2758c88dc155696badda79dba77c8c033",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/python_scripts/utils/stat_utils.py"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 441,
+      "sha256": "227667e4af9ba1cbf5abf3c45a6ee35dd94a84d68abf79a14ab217994567e442",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/requirements.txt"
+    },
+    {
+      "path": "scripts/evaluation/consistency_check_and_error_fixing.sh",
+      "bytes": 59,
+      "sha256": "b44a4b7dda6c7d48ac1c3be87b2e1a3fbd14273bb9b6d3f11ba96f13f7475888",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/evaluation/consistency_check_and_error_fixing.sh"
+    },
+    {
+      "path": "scripts/evaluation/inconsistency_analysis.sh",
+      "bytes": 76,
+      "sha256": "de338201045aada5c636ab95e22c9bac4b936f449ab8ec48c2c26b80847d1b6c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/evaluation/inconsistency_analysis.sh"
+    },
+    {
+      "path": "scripts/observations/error_cases_of_top_ranking_models.sh",
+      "bytes": 52,
+      "sha256": "a778b28ef85cf2c6d490fcdcd0955487b4285ae628fd697f484a1104fda7894a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/observations/error_cases_of_top_ranking_models.sh"
+    },
+    {
+      "path": "scripts/observations/error_rate_in_sampled_cases.sh",
+      "bytes": 54,
+      "sha256": "5f4f1d6a35fb187839656729f4dc909275979de1389fffba46f189de7f31c7bc",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/observations/error_rate_in_sampled_cases.sh"
+    },
+    {
+      "path": "scripts/observations/jaccard_similarity.sh",
+      "bytes": 75,
+      "sha256": "1fe3ae13c8cf7a3b6cb30f54e64ed855728d37bc7330272f70429e65ebc384d7",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/observations/jaccard_similarity.sh"
+    },
+    {
+      "path": "scripts/observations/nl_execution_accuracy_of_sampled_correct_cases.sh",
+      "bytes": 85,
+      "sha256": "35b47f27237ed3ac054ef33adcea4919cc03581a8d0228503d6fd634eeef41dc",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/observations/nl_execution_accuracy_of_sampled_correct_cases.sh"
+    },
+    {
+      "path": "scripts/reproduce/error_detection.sh",
+      "bytes": 639,
+      "sha256": "57d60f9930ba42c8393672b1adeac74e701cfa22bbfb95fefac6198e1612e04d",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/reproduce/error_detection.sh"
+    },
+    {
+      "path": "scripts/reproduce/model_accuracy_improvement.sh",
+      "bytes": 497,
+      "sha256": "2cae0fdf86efa502a7b002bea26ec8c692a30fe1796dd1d642902f27d3676295",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/scripts/reproduce/model_accuracy_improvement.sh"
+    },
+    {
+      "path": "third_party/ce_gen/check_equivance_by_verieql.py",
+      "bytes": 892,
+      "sha256": "eb50904e9c0c2f88f42ac7049c0faa5586ff548de8e360a4a82ea136fe2173e9",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/check_equivance_by_verieql.py"
+    },
+    {
+      "path": "third_party/ce_gen/evaluation.py",
+      "bytes": 23568,
+      "sha256": "de9234100e157f83c1b266489eb732f48c3df25059d6c35c78fe2847a0d1fbc0",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/evaluation.py"
+    },
+    {
+      "path": "third_party/ce_gen/minimize_ce.py",
+      "bytes": 8348,
+      "sha256": "4514caec9566a75b0b80806ff019abcadb1873f1c4362e7089feae667fcceb0a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/minimize_ce.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/app.py",
+      "bytes": 1391,
+      "sha256": "8b8329310053a1def0810bd8ee0244b700804f3d61b441a0924b1ab5bb851273",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/app.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/counter_example.py",
+      "bytes": 12638,
+      "sha256": "a53746946333dd82b5626cdaeef89cd1fbfb67f7fc4bd3835d920236f8712839",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/counter_example.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/modification/cli_within_timeout.py",
+      "bytes": 13521,
+      "sha256": "9608f95c20662e6633f5bea60454f2a92a887f0b5df0fe00314b6d963876d4f4",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/modification/cli_within_timeout.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/modification/main.py",
+      "bytes": 5931,
+      "sha256": "8de5db554f73f31aba813595959ac240c3dc78743c42b2c4cc6de4149d43b74b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/modification/main.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/process_sql.py",
+      "bytes": 5098,
+      "sha256": "0e436d7ccae49565969dcf7573321a96323348bcb6b482d993e128143502c0cb",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/process_sql.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/prove_api.py",
+      "bytes": 1646,
+      "sha256": "864b50b6ce28b38699f5cb9a8498979d5b82a08614f832ef46f14a26bde60ba5",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/prove_api.py"
+    },
+    {
+      "path": "third_party/ce_gen/solver/verieql.sh",
+      "bytes": 88,
+      "sha256": "3d415c1f6928fd097c52ecb744ee343c91c4001261f041e803df1072192dc777",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/verieql.sh"
+    },
+    {
+      "path": "third_party/ce_gen/solver/verieql_stop.sh",
+      "bytes": 19,
+      "sha256": "fcb0afd15196e42ee8442770cbdc0e06ce135e979be29dc544b98861fc5c2211",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/solver/verieql_stop.sh"
+    },
+    {
+      "path": "third_party/ce_gen/utils/exec_eval.py",
+      "bytes": 13392,
+      "sha256": "f0495b9628e0ac18250329042a614e4cff8f3e5792b6079005f44006d2d11795",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/utils/exec_eval.py"
+    },
+    {
+      "path": "third_party/ce_gen/utils/parse.py",
+      "bytes": 8244,
+      "sha256": "6414051f9b34405275ba9a3ba8bd2f6991ce3bdd69a0d9d0118309fde8923da5",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/utils/parse.py"
+    },
+    {
+      "path": "third_party/ce_gen/utils/process_sql.py",
+      "bytes": 16481,
+      "sha256": "f2f9280f6cd782e730e61b066540f28d23b3d16e11b01a89182b816f161d6ef9",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/third_party/ce_gen/utils/process_sql.py"
+    },
+    {
+      "path": "utils/constants.py",
+      "bytes": 1612,
+      "sha256": "dd9e0b2976f70330ad5b046d12f1de429124a0e909ecd0cda0e99c9ddf09ed28",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/constants.py"
+    },
+    {
+      "path": "utils/db_info/dbinfo.py",
+      "bytes": 11827,
+      "sha256": "ef1f65437e5b9226586471714901542efeb35f7d5c5c7dd4ba3cf5905e0ca386",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/dbinfo.py"
+    },
+    {
+      "path": "utils/db_info/exec_subprocess.py",
+      "bytes": 281,
+      "sha256": "006167049dcc9cee64b0b595d523084593efcad3724259ef5147401b537ed7fc",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/exec_subprocess.py"
+    },
+    {
+      "path": "utils/db_info/load.py",
+      "bytes": 245,
+      "sha256": "5c833001c4acf1d11f84aa80db575a648ec602deb9b89e950e42b47d7cb17a0b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/load.py"
+    },
+    {
+      "path": "utils/db_info/parse.py",
+      "bytes": 10219,
+      "sha256": "b868c096022964dae3848635dc92fcc0d8b77f875b4d496ecf33980e71af3533",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/parse.py"
+    },
+    {
+      "path": "utils/db_info/process_sql.py",
+      "bytes": 17913,
+      "sha256": "5fb94d237b52911077a79e69ace7d4eeffea5eda1158bd99b5bf59de6f6608de",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/process_sql.py"
+    },
+    {
+      "path": "utils/db_info/run.py",
+      "bytes": 2626,
+      "sha256": "e03e0958343d81f7eff4405b56782249bbd042b390502832d2bbf563b60c9f6b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/run.py"
+    },
+    {
+      "path": "utils/db_info/value_typing.py",
+      "bytes": 3258,
+      "sha256": "b8944b14f4f3fec45863f3273867c87576cd80ce8c0e6b812ce90084539c8436",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/value_typing.py"
+    },
+    {
+      "path": "utils/db_info/writedb.py",
+      "bytes": 4848,
+      "sha256": "f86a7d548bc278ee7b89d88cbe18e7c67e213bcd1c58962633ec384080f56ff8",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/db_info/writedb.py"
+    },
+    {
+      "path": "utils/llm_utils.py",
+      "bytes": 2330,
+      "sha256": "3d7b3c00e634cd6cacf6edfccb13e441ed39af6edc4bad90f49943fe758156a7",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/llm_utils.py"
+    },
+    {
+      "path": "utils/path_utils.py",
+      "bytes": 1635,
+      "sha256": "a115fe22527049ffe3c8d5e0f2375fb536e8303b204d78685bc05322ed6b5c5a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/path_utils.py"
+    },
+    {
+      "path": "utils/prompt_utils.py",
+      "bytes": 7232,
+      "sha256": "a622553e2f0764d3e1bb47d120f5224fddaa6229cc23782a1fde8ccd8a95b3c1",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/prompt_utils.py"
+    },
+    {
+      "path": "utils/sql_utils.py",
+      "bytes": 2572,
+      "sha256": "8816f0e32fd675ece7155373d952bc217207f20714a4e8b922b5ad7320cc3823",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/sql_utils.py"
+    },
+    {
+      "path": "utils/sqlite_utils.py",
+      "bytes": 1125,
+      "sha256": "bd2d87ad143b71de2e92257687e6aadb2f5bda835d73146cc01741c4c74c1987",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/sqlite_utils.py"
+    },
+    {
+      "path": "utils/utils.py",
+      "bytes": 5424,
+      "sha256": "abd1b553a900e6fd1ba060d713d4adb072d30a443f693192d9e7a56cbc9685f9",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/utils/utils.py"
+    }
+  ],
+  "scope": "Source downloaded, not automatically read or executed."
+}

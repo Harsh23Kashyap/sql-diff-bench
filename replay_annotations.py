@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parent
 
 
 def replay():
-    source_manifest=json.loads((ROOT/'analysis/source-acquisition.json').read_text())
+    source_manifest=json.loads((ROOT/'data/native-source-manifest.json').read_text())
     source_name='python_scripts/sql_error_rate.py'
     source=ROOT/'sources/SQLDriller'/source_name
     expected=next(row['sha256'] for row in source_manifest['files'] if row['path']==source_name)
@@ -20,7 +20,7 @@ def replay():
     exec(compile(ast.fix_missing_locations(ast.Module(body=[function],type_ignores=[])),str(source),'exec'),namespace)
     report={'scope':'Released annotation replay, not fresh SQLDriller inference, independent human adjudication or model retraining.',
             'native_source_sha256':expected,'datasets':{}}
-    acquired=json.loads((ROOT/'analysis/data-acquisition.json').read_text())
+    acquired=json.loads((ROOT/'data/annotation-input-manifest.json').read_text())
     paper={'spider':{'easy':(19,145),'medium':(84,220),'hard':(53,93),'extra':(27,42)},
            'bird':{'easy':(2,3),'medium':(119,298),'hard':(52,83),'extra':(99,116)}}
     for benchmark in ('spider','bird'):

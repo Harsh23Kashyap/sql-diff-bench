@@ -1,0 +1,319 @@
+{
+  "repository": "https://github.com/SJTU-IPADS/SQLDriller",
+  "commit": "651401923af77db68f7f32b060f57da1b8e1e444",
+  "files": [
+    {
+      "path": "data/spider/opt/train_sampled_all.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/opt/train_sampled_all.json",
+      "bytes": 198801,
+      "sha256": "c502bfe3de8d4e29a7150919f9318129e11ec4e3c63c9d9523e2fd41e5d7b111"
+    },
+    {
+      "path": "data/bird/opt/train_sampled_all.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/opt/train_sampled_all.json",
+      "bytes": 298399,
+      "sha256": "fa93ad8f4bfaa8035c578380f91813aeaf95fc06cd9955222b94c12951f4ca88"
+    },
+    {
+      "path": "data/spider/tables.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/tables.json",
+      "bytes": 885591,
+      "sha256": "fc69dacf57411349af82a049991f524365cd35033ae2e6b74e3d7093bf9899d2"
+    },
+    {
+      "path": "data/bird/tables.json",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/tables.json",
+      "bytes": 884435,
+      "sha256": "e78531b89aeab5ecf811cd69bd0d02759fb05d007b9efcd18105746fafedf78b"
+    },
+    {
+      "path": "data/spider/schemas/allergy_1.sql",
+      "bytes": 528,
+      "sha256": "dd296ed56b12dd7db4d2349c9361ba0858f891267f8f07278ecba60be7cde972",
+      "git_blob_sha1": "91f38557a14e2ed125324cd0cc2027043c6953d6",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/allergy_1.sql"
+    },
+    {
+      "path": "data/spider/db/allergy_1/allergy_1.sqlite",
+      "bytes": 20480,
+      "sha256": "c57157d642bac6de9cccc68137ff8a85593f1cf5d3bc13cb40d979de717a600c",
+      "git_blob_sha1": "1e4054a677f3857d4f04a85cdcacbbf5f2cfe5e3",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/allergy_1/allergy_1.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/bike_1.sql",
+      "bytes": 1664,
+      "sha256": "50021a5b3b016f7db495011333e3b8dab8fa111eb87a348d1241e60b649a62dc",
+      "git_blob_sha1": "5bb1f43b41583212a5c442a25fe70b7be666751d",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/bike_1.sql"
+    },
+    {
+      "path": "data/spider/db/bike_1/bike_1.sqlite",
+      "bytes": 1785856,
+      "sha256": "8356ee738f636a1fcc28109c5ee8f34359e116e3dad9fb17733ac0369bd1bd58",
+      "git_blob_sha1": "73e0e8b6dc4e230c0b02fa0aea48b670c8f39e08",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/bike_1/bike_1.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/book_2.sql",
+      "bytes": 406,
+      "sha256": "18f86c88d3707e69afdfaed46440d836be5509e490b418208126f87aa4b8acb2",
+      "git_blob_sha1": "365e635fbca2dcb34104e17532d7ce079cc5f96a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/book_2.sql"
+    },
+    {
+      "path": "data/spider/db/book_2/book_2.sqlite",
+      "bytes": 20480,
+      "sha256": "9dcc0571e0b8dab80f932f1d208d9cb38e800d68e5a94fc2315dbd646bd806b5",
+      "git_blob_sha1": "bded002e3a62775b74ea8b71497dce293adec0ab",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/book_2/book_2.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/department_management.sql",
+      "bytes": 693,
+      "sha256": "c47eedef31d9d7c42dc208bbd43c395e02e7f50d45c92d4cda21feb5df3f6bdb",
+      "git_blob_sha1": "7a542d2d2a91eb1041e10f79a61ef18128c4597b",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/department_management.sql"
+    },
+    {
+      "path": "data/spider/db/department_management/department_management.sqlite",
+      "bytes": 28672,
+      "sha256": "2d03bb2f47e20c8af9f799b7a772216edf606aa54e6cc0e8b5391891c5143943",
+      "git_blob_sha1": "94d0c9ccdd232f4093b309f93284168095a5b15a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/department_management/department_management.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/farm.sql",
+      "bytes": 1133,
+      "sha256": "c4158b133688fc601d50cb0103353904a53e6b5738be429ad919e0698186a32c",
+      "git_blob_sha1": "1721f08bf1266e5077d1f64e7250e8be01c9ff05",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/farm.sql"
+    },
+    {
+      "path": "data/spider/db/farm/farm.sqlite",
+      "bytes": 36864,
+      "sha256": "fd1480feec12c32e03e8059a5ab59f9cc7e6f0405a329480dfb55b83d1e26236",
+      "git_blob_sha1": "4e23babae1e62f36e392990c66f99793924a9c4f",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/farm/farm.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/flight_1.sql",
+      "bytes": 808,
+      "sha256": "d462cb602345422c3d9c563b0586618f3dfb419f1412aca45e50dcaffa112070",
+      "git_blob_sha1": "a109ae7970b64549495190bc468496ae7504bdae",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/flight_1.sql"
+    },
+    {
+      "path": "data/spider/db/flight_1/flight_1.sqlite",
+      "bytes": 36864,
+      "sha256": "e14561eac7ef8f6cb5d7ad860cd6e8b26e5add66384d78769f3cc1aa94614aab",
+      "git_blob_sha1": "10a38d7226faabbb4a0a2d75356f74448a7b5273",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/flight_1/flight_1.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/musical.sql",
+      "bytes": 396,
+      "sha256": "78c12005cb474da530a189b7e02077c12148ee20a928fae0ebd1455a1eeae9d3",
+      "git_blob_sha1": "70ba25293eca95286fe28570eb54815c8f32ad96",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/musical.sql"
+    },
+    {
+      "path": "data/spider/db/musical/musical.sqlite",
+      "bytes": 20480,
+      "sha256": "24da5963985d6cda412a306dd18270c1fca8e354d2435ce47792bb8f0168b30d",
+      "git_blob_sha1": "8d47c1db6e393c4546b9ec1e89abd2c9d29af479",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/musical/musical.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/product_catalog.sql",
+      "bytes": 1802,
+      "sha256": "f99b6f94acb3bcb6dc7350cbec3e87a8b73d0b59b552b61a8ad38400e6969543",
+      "git_blob_sha1": "8f86f280db160b8930a4cdc84efa976f13f8d90d",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/product_catalog.sql"
+    },
+    {
+      "path": "data/spider/db/product_catalog/product_catalog.sqlite",
+      "bytes": 24576,
+      "sha256": "bf1369557f84a8487b602297fb5673f794df75962dcb5dda61176eb62b930281",
+      "git_blob_sha1": "6ba9352c86ef79b30ba83db352fb4687c97286e1",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/product_catalog/product_catalog.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/student_assessment.sql",
+      "bytes": 2662,
+      "sha256": "4aadb3e0112faaef1bffb4d071acc8a79437c05b24417310fe2717060a2d920e",
+      "git_blob_sha1": "bfa2d032ebe5f96efc6dde3472a438877906e316",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/student_assessment.sql"
+    },
+    {
+      "path": "data/spider/db/student_assessment/student_assessment.sqlite",
+      "bytes": 57344,
+      "sha256": "bf4749e6bec0637379420e678abc8d5966fa78fa4e606aa62f31943596fb6cec",
+      "git_blob_sha1": "ea8d26bfc3d516df865ba4d10bd6fcd28a3c3c40",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/student_assessment/student_assessment.sqlite"
+    },
+    {
+      "path": "data/spider/schemas/twitter_1.sql",
+      "bytes": 681,
+      "sha256": "59a0692967f1f2f967c73f95c8ab90c7a41d0a45b4de75b8c514b69eafcc1db6",
+      "git_blob_sha1": "aa228c38321516c8edffdc138f937690828e5eb7",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/schemas/twitter_1.sql"
+    },
+    {
+      "path": "data/spider/db/twitter_1/twitter_1.sqlite",
+      "bytes": 45056,
+      "sha256": "fc24333114734040655e23966adb12f710147c3e3cf9c53cd43c0dc3af27f30c",
+      "git_blob_sha1": "11b868fe6b6f46359607931e5b5e6e59a32cd74c",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/spider/db/twitter_1/twitter_1.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/authors.sql",
+      "bytes": 838,
+      "sha256": "07e26b4924d70006aadf588e9217114011862fc4a87378d273ecac94a206b45f",
+      "git_blob_sha1": "3684aa0f5ff6d3eb646e549493b597c4ccc065d7",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/authors.sql"
+    },
+    {
+      "path": "data/bird/db/authors/authors.sqlite",
+      "bytes": 24576,
+      "sha256": "e874e6429d4cb0390defcdb8981f928ff4377982b141efa1eee1aededd0c5c26",
+      "git_blob_sha1": "48c8e41bf89e2d65aa6ec66f7f9e27d2e50c05f1",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/authors/authors.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/college_completion.sql",
+      "bytes": 4451,
+      "sha256": "751b938f835e947db88d034d195c21b8f6447fc56d1a4d16f148b9eb7d477127",
+      "git_blob_sha1": "7a10c2a8bfd3be4cc23c145a8c719ba0ad4b1b83",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/college_completion.sql"
+    },
+    {
+      "path": "data/bird/db/college_completion/college_completion.sqlite",
+      "bytes": 32768,
+      "sha256": "01cec554f48c6788c2eec3c1e9626407ef52da7062d91f9f2dd6662b28a38e2e",
+      "git_blob_sha1": "c7d44e1461004d9665a6642f5a626075320b6ba9",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/college_completion/college_completion.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/disney.sql",
+      "bytes": 1233,
+      "sha256": "ac876092a9447a00e5fa97e4110abd50f66e470e27a9ae4d58490934c202a93d",
+      "git_blob_sha1": "f45dee892edb6a269e5c4ba9404bd32ba7627031",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/disney.sql"
+    },
+    {
+      "path": "data/bird/db/disney/disney.sqlite",
+      "bytes": 40960,
+      "sha256": "5f38f2244133763cd362f9a56fa519390f4a3b246e68598203e9683ee3ee105e",
+      "git_blob_sha1": "d73b4067c79efc0b13cf7a647a5fc918f4073fd6",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/disney/disney.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/food_inspection.sql",
+      "bytes": 1332,
+      "sha256": "14318b6d80c961085c8f8120c933a4cb3bab287cb8f07dcc2033b3d0b2a53d8b",
+      "git_blob_sha1": "e3b8c9ba2e631c31703a4da89620358640c71624",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/food_inspection.sql"
+    },
+    {
+      "path": "data/bird/db/food_inspection/food_inspection.sqlite",
+      "bytes": 16384,
+      "sha256": "148d6d641560a64f569165f5ae7ebaac7ada712cb06b7be65a24b9d67d3f9416",
+      "git_blob_sha1": "cc7d1eeb5c34d6b40196aad2ca5d2e57fc2dfe5a",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/food_inspection/food_inspection.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/hockey.sql",
+      "bytes": 8512,
+      "sha256": "5be4a8f597a3635c81c438bf05f5aecd4346c710e6e71d74664702b920533cd2",
+      "git_blob_sha1": "3a6893b854a353baf9cfb66d21b63b72e4da5441",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/hockey.sql"
+    },
+    {
+      "path": "data/bird/db/hockey/hockey.sqlite",
+      "bytes": 159744,
+      "sha256": "5aad2bd4a70b1175fbe6c3258952ddcdab758f1a61136dd0ac6f4b200105ea01",
+      "git_blob_sha1": "72daaeabd3ec73934450ffa9036c6ce3adc82c9d",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/hockey/hockey.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/legislator.sql",
+      "bytes": 3730,
+      "sha256": "2a4007255ee2481a87000f6e275cf7a1f7186b847f88dcaf5ed8b7910bf68fa5",
+      "git_blob_sha1": "889a83c726673263077960b8c49f7e7e8d017c5e",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/legislator.sql"
+    },
+    {
+      "path": "data/bird/db/legislator/legislator.sqlite",
+      "bytes": 53248,
+      "sha256": "ef8ea1d3f2374676833667ece32584933e492ea4f87e36d393fcff76df78b1a8",
+      "git_blob_sha1": "949a74ab2aefd1951970d124cc1e5c7a0b1825a4",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/legislator/legislator.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/retail_complains.sql",
+      "bytes": 2271,
+      "sha256": "3fd7f32fd028f5228c53334adab8f52fb0426be14c16720eabbcc1fc8f26bc57",
+      "git_blob_sha1": "a16a8260946490fa74771e7e563bd2e6fd742199",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/retail_complains.sql"
+    },
+    {
+      "path": "data/bird/db/retail_complains/retail_complains.sqlite",
+      "bytes": 49152,
+      "sha256": "1e4d3891357ee57fb0f6c52e8f34fa49b3ed6f84c118f958bf6d73cf81942c3a",
+      "git_blob_sha1": "ab841ecc52828b0d68e65f24a4e0b56328d24cb0",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/retail_complains/retail_complains.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/software_company.sql",
+      "bytes": 1173,
+      "sha256": "2907b0b86d0b8fa3147e9ff74c6b4ea26a971096242cb7f76f865d7f8f27a315",
+      "git_blob_sha1": "8dd59b3e2af07a013e78f646fbd9ebbeddfb2331",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/software_company.sql"
+    },
+    {
+      "path": "data/bird/db/software_company/software_company.sqlite",
+      "bytes": 24576,
+      "sha256": "479f1ff5e41dac290cc2a7aa1b422a0d309a2603eed31a0d3979a9cf3ef622e4",
+      "git_blob_sha1": "8181bd1b1df8786d24cabdfd52345004d2b40386",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/software_company/software_company.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/superstore.sql",
+      "bytes": 2462,
+      "sha256": "8e78233bea609ca5c0fd560d38e754f6fbc2c7775ba8c0fbed288d7637821a2e",
+      "git_blob_sha1": "6a778c370558ab5ab51768ec24e7e69a6b304759",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/superstore.sql"
+    },
+    {
+      "path": "data/bird/db/superstore/superstore.sqlite",
+      "bytes": 36864,
+      "sha256": "1b102a440699a01da8a97e370cae0e062a6259b42eedd6a34906f73a8135de70",
+      "git_blob_sha1": "34415852308d6128816fcb49247764cc6399e6d5",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/superstore/superstore.sqlite"
+    },
+    {
+      "path": "data/bird/schemas/video_games.sql",
+      "bytes": 1439,
+      "sha256": "409c107c250ea05180e65d3420631cff953873e70bd95c1b749ce90b11d03a6c",
+      "git_blob_sha1": "529b5aa1ee1a1380cb5709a8110a15d202e447a4",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/schemas/video_games.sql"
+    },
+    {
+      "path": "data/bird/db/video_games/video_games.sqlite",
+      "bytes": 36864,
+      "sha256": "733b56a8a4438e77f42e851d8f8eb621434e0c75b962bbc58806b2dbf988ef25",
+      "git_blob_sha1": "dac060d4faafbb637f9e23bcd251e721d95eb921",
+      "url": "https://raw.githubusercontent.com/SJTU-IPADS/SQLDriller/651401923af77db68f7f32b060f57da1b8e1e444/data/bird/db/video_games/video_games.sqlite"
+    }
+  ],
+  "cohort_pairs": 455,
+  "controls": 64,
+  "schemas": 20,
+  "unsupported_foreign_key_schemas": [
+    "bird/hockey",
+    "bird/legislator",
+    "bird/college_completion"
+  ],
+  "scope": "Released corrected-pair cohort; annotations are author judgments, not universal semantic labels. All original source rows retained in acquisition. No query outcomes generated by input preparation."
+}

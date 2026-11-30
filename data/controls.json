@@ -1,0 +1,578 @@
+[
+  {
+    "id": "control-spider-424",
+    "identity": "control/spider/424",
+    "benchmark": "spider",
+    "schema": "spider/flight_1",
+    "split": "development",
+    "original": "SELECT T3.name FROM Employee AS T1 JOIN Certificate AS T2 ON T1.eid  =  T2.eid JOIN Aircraft AS T3 ON T3.aid  =  T2.aid WHERE T1.name  =  'John Williams'",
+    "corrected": "SELECT * FROM (SELECT T3.name FROM Employee AS T1 JOIN Certificate AS T2 ON T1.eid  =  T2.eid JOIN Aircraft AS T3 ON T3.aid  =  T2.aid WHERE T1.name  =  'John Williams') AS review_control"
+  },
+  {
+    "id": "control-spider-413",
+    "identity": "control/spider/413",
+    "benchmark": "spider",
+    "schema": "spider/flight_1",
+    "split": "development",
+    "original": "SELECT T1.flno FROM Flight AS T1 JOIN Aircraft AS T2 ON T1.aid  =  T2.aid WHERE T2.name  =  'Airbus A340-300'",
+    "corrected": "SELECT * FROM (SELECT T1.flno FROM Flight AS T1 JOIN Aircraft AS T2 ON T1.aid  =  T2.aid WHERE T2.name  =  'Airbus A340-300') AS review_control"
+  },
+  {
+    "id": "control-spider-66",
+    "identity": "control/spider/66",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT T1.student_id ,  T2.course_name FROM student_course_registrations AS T1 JOIN courses AS T2 ON T1.course_id = T2.course_id",
+    "corrected": "SELECT * FROM (SELECT T1.student_id ,  T2.course_name FROM student_course_registrations AS T1 JOIN courses AS T2 ON T1.course_id = T2.course_id) AS review_control"
+  },
+  {
+    "id": "control-spider-177",
+    "identity": "control/spider/177",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT city ,  COUNT(*) FROM station GROUP BY city HAVING COUNT(*)  >=  15",
+    "corrected": "SELECT * FROM (SELECT city ,  COUNT(*) FROM station GROUP BY city HAVING COUNT(*)  >=  15) AS review_control"
+  },
+  {
+    "id": "control-spider-449",
+    "identity": "control/spider/449",
+    "benchmark": "spider",
+    "schema": "spider/allergy_1",
+    "split": "test",
+    "original": "SELECT allergytype FROM Allergy_type WHERE allergy  =  'Cat'",
+    "corrected": "SELECT * FROM (SELECT allergytype FROM Allergy_type WHERE allergy  =  'Cat') AS review_control"
+  },
+  {
+    "id": "control-spider-141",
+    "identity": "control/spider/141",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT id FROM station WHERE city  =  'San Francisco' INTERSECT SELECT station_id FROM status GROUP BY station_id HAVING avg(bikes_available)  >  10",
+    "corrected": "SELECT * FROM (SELECT id FROM station WHERE city  =  'San Francisco' INTERSECT SELECT station_id FROM status GROUP BY station_id HAVING avg(bikes_available)  >  10) AS review_control"
+  },
+  {
+    "id": "control-spider-307",
+    "identity": "control/spider/307",
+    "benchmark": "spider",
+    "schema": "spider/product_catalog",
+    "split": "test",
+    "original": "SELECT catalog_level_name ,  catalog_level_number FROM Catalog_Structure WHERE catalog_level_number BETWEEN 5 AND 10",
+    "corrected": "SELECT * FROM (SELECT catalog_level_name ,  catalog_level_number FROM Catalog_Structure WHERE catalog_level_number BETWEEN 5 AND 10) AS review_control"
+  },
+  {
+    "id": "control-spider-220",
+    "identity": "control/spider/220",
+    "benchmark": "spider",
+    "schema": "spider/book_2",
+    "split": "development",
+    "original": "SELECT Publisher FROM publication ORDER BY Price DESC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT Publisher FROM publication ORDER BY Price DESC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-spider-180",
+    "identity": "control/spider/180",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT start_station_id ,  start_station_name FROM trip GROUP BY start_station_name HAVING COUNT(*)  >=  200",
+    "corrected": "SELECT * FROM (SELECT start_station_id ,  start_station_name FROM trip GROUP BY start_station_name HAVING COUNT(*)  >=  200) AS review_control"
+  },
+  {
+    "id": "control-spider-7",
+    "identity": "control/spider/7",
+    "benchmark": "spider",
+    "schema": "spider/department_management",
+    "split": "development",
+    "original": "SELECT born_state FROM head GROUP BY born_state HAVING count(*)  >=  3",
+    "corrected": "SELECT * FROM (SELECT born_state FROM head GROUP BY born_state HAVING count(*)  >=  3) AS review_control"
+  },
+  {
+    "id": "control-spider-74",
+    "identity": "control/spider/74",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT T2.candidate_id FROM people AS T1 JOIN candidates AS T2 ON T1.person_id = T2.candidate_id WHERE T1.email_address = 'stanley.monahan@example.org'",
+    "corrected": "SELECT * FROM (SELECT T2.candidate_id FROM people AS T1 JOIN candidates AS T2 ON T1.person_id = T2.candidate_id WHERE T1.email_address = 'stanley.monahan@example.org') AS review_control"
+  },
+  {
+    "id": "control-spider-151",
+    "identity": "control/spider/151",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT avg(long) FROM station WHERE id NOT IN (SELECT station_id FROM status GROUP BY station_id HAVING max(bikes_available)  >  10)",
+    "corrected": "SELECT * FROM (SELECT avg(long) FROM station WHERE id NOT IN (SELECT station_id FROM status GROUP BY station_id HAVING max(bikes_available)  >  10)) AS review_control"
+  },
+  {
+    "id": "control-spider-72",
+    "identity": "control/spider/72",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT count(*) FROM courses AS T1 JOIN student_course_attendance AS T2 ON T1.course_id = T2.course_id WHERE T2.student_id = 171",
+    "corrected": "SELECT * FROM (SELECT count(*) FROM courses AS T1 JOIN student_course_attendance AS T2 ON T1.course_id = T2.course_id WHERE T2.student_id = 171) AS review_control"
+  },
+  {
+    "id": "control-spider-239",
+    "identity": "control/spider/239",
+    "benchmark": "spider",
+    "schema": "spider/musical",
+    "split": "development",
+    "original": "SELECT Character ,  Duration FROM actor",
+    "corrected": "SELECT * FROM (SELECT Character ,  Duration FROM actor) AS review_control"
+  },
+  {
+    "id": "control-spider-387",
+    "identity": "control/spider/387",
+    "benchmark": "spider",
+    "schema": "spider/flight_1",
+    "split": "development",
+    "original": "SELECT origin FROM Flight WHERE destination  =  'Honolulu'",
+    "corrected": "SELECT * FROM (SELECT origin FROM Flight WHERE destination  =  'Honolulu') AS review_control"
+  },
+  {
+    "id": "control-spider-154",
+    "identity": "control/spider/154",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT date ,  zip_code FROM weather WHERE max_temperature_f  >=  80",
+    "corrected": "SELECT * FROM (SELECT date ,  zip_code FROM weather WHERE max_temperature_f  >=  80) AS review_control"
+  },
+  {
+    "id": "control-spider-103",
+    "identity": "control/spider/103",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT * FROM student_course_registrations WHERE student_id NOT IN (SELECT student_id FROM student_course_attendance)",
+    "corrected": "SELECT * FROM (SELECT * FROM student_course_registrations WHERE student_id NOT IN (SELECT student_id FROM student_course_attendance)) AS review_control"
+  },
+  {
+    "id": "control-spider-166",
+    "identity": "control/spider/166",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT count(*) FROM trip AS T1 JOIN station AS T2 ON T1.end_station_id  =  T2.id WHERE T2.city != 'San Francisco'",
+    "corrected": "SELECT * FROM (SELECT count(*) FROM trip AS T1 JOIN station AS T2 ON T1.end_station_id  =  T2.id WHERE T2.city != 'San Francisco') AS review_control"
+  },
+  {
+    "id": "control-spider-237",
+    "identity": "control/spider/237",
+    "benchmark": "spider",
+    "schema": "spider/musical",
+    "split": "development",
+    "original": "SELECT Name FROM actor ORDER BY Name ASC",
+    "corrected": "SELECT * FROM (SELECT Name FROM actor ORDER BY Name ASC) AS review_control"
+  },
+  {
+    "id": "control-spider-458",
+    "identity": "control/spider/458",
+    "benchmark": "spider",
+    "schema": "spider/allergy_1",
+    "split": "test",
+    "original": "SELECT allergytype FROM Allergy_type GROUP BY allergytype ORDER BY count(*) ASC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT allergytype FROM Allergy_type GROUP BY allergytype ORDER BY count(*) ASC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-spider-386",
+    "identity": "control/spider/386",
+    "benchmark": "spider",
+    "schema": "spider/flight_1",
+    "split": "development",
+    "original": "SELECT flno FROM Flight WHERE origin  =  'Los Angeles'",
+    "corrected": "SELECT * FROM (SELECT flno FROM Flight WHERE origin  =  'Los Angeles') AS review_control"
+  },
+  {
+    "id": "control-spider-160",
+    "identity": "control/spider/160",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT date ,  zip_code FROM weather WHERE min_dew_point_f  <  (SELECT min(min_dew_point_f) FROM weather WHERE zip_code  =  94107)",
+    "corrected": "SELECT * FROM (SELECT date ,  zip_code FROM weather WHERE min_dew_point_f  <  (SELECT min(min_dew_point_f) FROM weather WHERE zip_code  =  94107)) AS review_control"
+  },
+  {
+    "id": "control-spider-78",
+    "identity": "control/spider/78",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT T1.student_details FROM students AS T1 JOIN student_course_registrations AS T2 ON T1.student_id = T2.student_id GROUP BY T1.student_id ORDER BY count(*) DESC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT T1.student_details FROM students AS T1 JOIN student_course_registrations AS T2 ON T1.student_id = T2.student_id GROUP BY T1.student_id ORDER BY count(*) DESC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-spider-219",
+    "identity": "control/spider/219",
+    "benchmark": "spider",
+    "schema": "spider/book_2",
+    "split": "development",
+    "original": "SELECT DISTINCT Publisher FROM publication WHERE Price  >  5000000",
+    "corrected": "SELECT * FROM (SELECT DISTINCT Publisher FROM publication WHERE Price  >  5000000) AS review_control"
+  },
+  {
+    "id": "control-spider-115",
+    "identity": "control/spider/115",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT start_station_name ,  end_station_name FROM trip ORDER BY id LIMIT 3",
+    "corrected": "SELECT * FROM (SELECT start_station_name ,  end_station_name FROM trip ORDER BY id LIMIT 3) AS review_control"
+  },
+  {
+    "id": "control-spider-212",
+    "identity": "control/spider/212",
+    "benchmark": "spider",
+    "schema": "spider/bike_1",
+    "split": "test",
+    "original": "SELECT avg(T1.lat) ,  avg(T1.long) FROM station AS T1 JOIN trip AS T2 ON T1.id  =  T2.start_station_id",
+    "corrected": "SELECT * FROM (SELECT avg(T1.lat) ,  avg(T1.long) FROM station AS T1 JOIN trip AS T2 ON T1.id  =  T2.start_station_id) AS review_control"
+  },
+  {
+    "id": "control-spider-304",
+    "identity": "control/spider/304",
+    "benchmark": "spider",
+    "schema": "spider/product_catalog",
+    "split": "test",
+    "original": "SELECT attribute_data_type FROM Attribute_Definitions GROUP BY attribute_data_type HAVING count(*)  >  3",
+    "corrected": "SELECT * FROM (SELECT attribute_data_type FROM Attribute_Definitions GROUP BY attribute_data_type HAVING count(*)  >  3) AS review_control"
+  },
+  {
+    "id": "control-spider-253",
+    "identity": "control/spider/253",
+    "benchmark": "spider",
+    "schema": "spider/musical",
+    "split": "development",
+    "original": "SELECT T1.Name FROM actor AS T1 JOIN musical AS T2 ON T1.Musical_ID  =  T2.Musical_ID WHERE T2.Name  =  'The Phantom of the Opera'",
+    "corrected": "SELECT * FROM (SELECT T1.Name FROM actor AS T1 JOIN musical AS T2 ON T1.Musical_ID  =  T2.Musical_ID WHERE T2.Name  =  'The Phantom of the Opera') AS review_control"
+  },
+  {
+    "id": "control-spider-247",
+    "identity": "control/spider/247",
+    "benchmark": "spider",
+    "schema": "spider/musical",
+    "split": "development",
+    "original": "SELECT Name FROM musical WHERE Nominee  =  'Bob Fosse'",
+    "corrected": "SELECT * FROM (SELECT Name FROM musical WHERE Nominee  =  'Bob Fosse') AS review_control"
+  },
+  {
+    "id": "control-spider-434",
+    "identity": "control/spider/434",
+    "benchmark": "spider",
+    "schema": "spider/flight_1",
+    "split": "development",
+    "original": "SELECT T2.name FROM Certificate AS T1 JOIN Aircraft AS T2 ON T2.aid  =  T1.aid WHERE T2.distance  >  5000 GROUP BY T1.aid ORDER BY count(*)  >=  5",
+    "corrected": "SELECT * FROM (SELECT T2.name FROM Certificate AS T1 JOIN Aircraft AS T2 ON T2.aid  =  T1.aid WHERE T2.distance  >  5000 GROUP BY T1.aid ORDER BY count(*)  >=  5) AS review_control"
+  },
+  {
+    "id": "control-spider-57",
+    "identity": "control/spider/57",
+    "benchmark": "spider",
+    "schema": "spider/student_assessment",
+    "split": "development",
+    "original": "SELECT T1.course_name FROM courses AS T1 JOIN student_course_registrations AS T2 ON T1.course_id = T2.course_Id GROUP BY T1.course_id ORDER BY count(*) DESC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT T1.course_name FROM courses AS T1 JOIN student_course_registrations AS T2 ON T1.course_id = T2.course_Id GROUP BY T1.course_id ORDER BY count(*) DESC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-spider-12",
+    "identity": "control/spider/12",
+    "benchmark": "spider",
+    "schema": "spider/department_management",
+    "split": "development",
+    "original": "SELECT DISTINCT T1.age FROM management AS T2 JOIN head AS T1 ON T1.head_id  =  T2.head_id WHERE T2.temporary_acting  =  'Yes'",
+    "corrected": "SELECT * FROM (SELECT DISTINCT T1.age FROM management AS T2 JOIN head AS T1 ON T1.head_id  =  T2.head_id WHERE T2.temporary_acting  =  'Yes') AS review_control"
+  },
+  {
+    "id": "control-bird-8802",
+    "identity": "control/bird/8802",
+    "benchmark": "bird",
+    "schema": "bird/food_inspection",
+    "split": "test",
+    "original": "SELECT CAST(SUM(CASE WHEN T2.name = 'Chairman Bao' THEN T1.score ELSE 0 END) AS REAL) / COUNT(CASE WHEN T1.type = 'Routine - Unscheduled' THEN T1.score ELSE 0 END) FROM inspections AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id",
+    "corrected": "SELECT * FROM (SELECT CAST(SUM(CASE WHEN T2.name = 'Chairman Bao' THEN T1.score ELSE 0 END) AS REAL) / COUNT(CASE WHEN T1.type = 'Routine - Unscheduled' THEN T1.score ELSE 0 END) FROM inspections AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id) AS review_control"
+  },
+  {
+    "id": "control-bird-7791",
+    "identity": "control/bird/7791",
+    "benchmark": "bird",
+    "schema": "bird/hockey",
+    "split": "development",
+    "original": "SELECT T2.shootCatch, T2.firstName, T2.lastName FROM Goalies AS T1 INNER JOIN Master AS T2 ON T1.playerID = T2.playerID AND T1.year = 1973 WHERE T1.tmID = 'QUN' AND T1.GP = 32",
+    "corrected": "SELECT * FROM (SELECT T2.shootCatch, T2.firstName, T2.lastName FROM Goalies AS T1 INNER JOIN Master AS T2 ON T1.playerID = T2.playerID AND T1.year = 1973 WHERE T1.tmID = 'QUN' AND T1.GP = 32) AS review_control"
+  },
+  {
+    "id": "control-bird-7641",
+    "identity": "control/bird/7641",
+    "benchmark": "bird",
+    "schema": "bird/hockey",
+    "split": "development",
+    "original": "SELECT T2.nameGiven , T2.birthYear, T2.birthMon, T2.birthDay, T3.name FROM Goalies AS T1 INNER JOIN Master AS T2 ON T2.playerID = T1.playerID INNER JOIN Teams AS T3 ON T3.lgID = T1.lgID WHERE T3.tmID = 'MTL' GROUP BY T2.nameGiven, T2.birthYear, T2.birthMon, T2.birthDay, T3.name ORDER BY COUNT(T2.coachID) DESC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT T2.nameGiven , T2.birthYear, T2.birthMon, T2.birthDay, T3.name FROM Goalies AS T1 INNER JOIN Master AS T2 ON T2.playerID = T1.playerID INNER JOIN Teams AS T3 ON T3.lgID = T1.lgID WHERE T3.tmID = 'MTL' GROUP BY T2.nameGiven, T2.birthYear, T2.birthMon, T2.birthDay, T3.name ORDER BY COUNT(T2.coachID) DESC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-bird-3589",
+    "identity": "control/bird/3589",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT COUNT(T1.JournalId) FROM Paper AS T1 INNER JOIN Journal AS T2 ON T1.JournalId = T2.Id WHERE T2.FullName = 'Iet Software/iee Proceedings - Software'",
+    "corrected": "SELECT * FROM (SELECT COUNT(T1.JournalId) FROM Paper AS T1 INNER JOIN Journal AS T2 ON T1.JournalId = T2.Id WHERE T2.FullName = 'Iet Software/iee Proceedings - Software') AS review_control"
+  },
+  {
+    "id": "control-bird-4732",
+    "identity": "control/bird/4732",
+    "benchmark": "bird",
+    "schema": "bird/disney",
+    "split": "development",
+    "original": "SELECT T1.movie_title, MAX(T1.release_date), MAX(T1.inflation_adjusted_gross) FROM movies_total_gross AS T1 INNER JOIN director AS T2 ON T1.movie_title = T2.name WHERE T2.director = 'Chris Buck'",
+    "corrected": "SELECT * FROM (SELECT T1.movie_title, MAX(T1.release_date), MAX(T1.inflation_adjusted_gross) FROM movies_total_gross AS T1 INNER JOIN director AS T2 ON T1.movie_title = T2.name WHERE T2.director = 'Chris Buck') AS review_control"
+  },
+  {
+    "id": "control-bird-8789",
+    "identity": "control/bird/8789",
+    "benchmark": "bird",
+    "schema": "bird/food_inspection",
+    "split": "test",
+    "original": "SELECT business_id FROM inspections GROUP BY business_id ORDER BY COUNT(business_id) DESC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT business_id FROM inspections GROUP BY business_id ORDER BY COUNT(business_id) DESC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-bird-3622",
+    "identity": "control/bird/3622",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT ShortName FROM Journal WHERE FullName = 'Software - Concepts and Tools / Structured Programming'",
+    "corrected": "SELECT * FROM (SELECT ShortName FROM Journal WHERE FullName = 'Software - Concepts and Tools / Structured Programming') AS review_control"
+  },
+  {
+    "id": "control-bird-3636",
+    "identity": "control/bird/3636",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT CAST(SUM(CASE WHEN T1.ConferenceId = 0 AND T1.JournalId = 0 THEN 1 ELSE 0 END) AS REAL) / COUNT(T1.Id) FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T2.Name = 'John Van Reenen'",
+    "corrected": "SELECT * FROM (SELECT CAST(SUM(CASE WHEN T1.ConferenceId = 0 AND T1.JournalId = 0 THEN 1 ELSE 0 END) AS REAL) / COUNT(T1.Id) FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T2.Name = 'John Van Reenen') AS review_control"
+  },
+  {
+    "id": "control-bird-4669",
+    "identity": "control/bird/4669",
+    "benchmark": "bird",
+    "schema": "bird/disney",
+    "split": "development",
+    "original": "SELECT T1.`voice-actor` FROM `voice-actors` AS T1 INNER JOIN characters AS T2 ON T2.movie_title = T1.movie WHERE T2.movie_title = 'The Rescuers' AND T1.character = T2.villian",
+    "corrected": "SELECT * FROM (SELECT T1.`voice-actor` FROM `voice-actors` AS T1 INNER JOIN characters AS T2 ON T2.movie_title = T1.movie WHERE T2.movie_title = 'The Rescuers' AND T1.character = T2.villian) AS review_control"
+  },
+  {
+    "id": "control-bird-8537",
+    "identity": "control/bird/8537",
+    "benchmark": "bird",
+    "schema": "bird/software_company",
+    "split": "development",
+    "original": "SELECT COUNT(T1.ID) FROM Customers AS T1 INNER JOIN Demog AS T2 ON T1.GEOID = T2.GEOID WHERE T1.MARITAL_STATUS = 'Divorced' AND T1.age < 50",
+    "corrected": "SELECT * FROM (SELECT COUNT(T1.ID) FROM Customers AS T1 INNER JOIN Demog AS T2 ON T1.GEOID = T2.GEOID WHERE T1.MARITAL_STATUS = 'Divorced' AND T1.age < 50) AS review_control"
+  },
+  {
+    "id": "control-bird-4911",
+    "identity": "control/bird/4911",
+    "benchmark": "bird",
+    "schema": "bird/legislator",
+    "split": "development",
+    "original": "SELECT COUNT(T.bioguide_id) FROM ( SELECT T1.bioguide_id FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T2.type = 'rep' AND T2.state = 'MI' AND T1.gender_bio = 'F' GROUP BY T1.bioguide_id ) T",
+    "corrected": "SELECT * FROM (SELECT COUNT(T.bioguide_id) FROM ( SELECT T1.bioguide_id FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T2.type = 'rep' AND T2.state = 'MI' AND T1.gender_bio = 'F' GROUP BY T1.bioguide_id ) T) AS review_control"
+  },
+  {
+    "id": "control-bird-3559",
+    "identity": "control/bird/3559",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT T2.Name FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T1.Id > 100 AND T1.Id < 106",
+    "corrected": "SELECT * FROM (SELECT T2.Name FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T1.Id > 100 AND T1.Id < 106) AS review_control"
+  },
+  {
+    "id": "control-bird-3388",
+    "identity": "control/bird/3388",
+    "benchmark": "bird",
+    "schema": "bird/video_games",
+    "split": "test",
+    "original": "SELECT T3.game_name FROM game_platform AS T1 INNER JOIN game_publisher AS T2 ON T1.game_publisher_id = T2.id INNER JOIN game AS T3 ON T2.game_id = T3.id WHERE T1.release_year = 2011",
+    "corrected": "SELECT * FROM (SELECT T3.game_name FROM game_platform AS T1 INNER JOIN game_publisher AS T2 ON T1.game_publisher_id = T2.id INNER JOIN game AS T3 ON T2.game_id = T3.id WHERE T1.release_year = 2011) AS review_control"
+  },
+  {
+    "id": "control-bird-280",
+    "identity": "control/bird/280",
+    "benchmark": "bird",
+    "schema": "bird/retail_complains",
+    "split": "test",
+    "original": "SELECT COUNT(T1.age) FROM client AS T1 INNER JOIN district AS T2 ON T1.district_id = T2.district_id WHERE T1.age BETWEEN 12 AND 20 AND T2.division = 'Mountain'",
+    "corrected": "SELECT * FROM (SELECT COUNT(T1.age) FROM client AS T1 INNER JOIN district AS T2 ON T1.district_id = T2.district_id WHERE T1.age BETWEEN 12 AND 20 AND T2.division = 'Mountain') AS review_control"
+  },
+  {
+    "id": "control-bird-3441",
+    "identity": "control/bird/3441",
+    "benchmark": "bird",
+    "schema": "bird/video_games",
+    "split": "test",
+    "original": "SELECT T.game_name FROM ( SELECT T1.game_name FROM game AS T1 INNER JOIN game_publisher AS T2 ON T1.id = T2.game_id INNER JOIN game_platform AS T3 ON T2.id = T3.game_publisher_id INNER JOIN region_sales AS T4 ON T3.id = T4.game_platform_id ORDER BY T4.num_sales LIMIT 1 ) t",
+    "corrected": "SELECT * FROM (SELECT T.game_name FROM ( SELECT T1.game_name FROM game AS T1 INNER JOIN game_publisher AS T2 ON T1.id = T2.game_id INNER JOIN game_platform AS T3 ON T2.id = T3.game_publisher_id INNER JOIN region_sales AS T4 ON T3.id = T4.game_platform_id ORDER BY T4.num_sales LIMIT 1 ) t) AS review_control"
+  },
+  {
+    "id": "control-bird-4761",
+    "identity": "control/bird/4761",
+    "benchmark": "bird",
+    "schema": "bird/legislator",
+    "split": "development",
+    "original": "SELECT T1.party FROM `current-terms` AS T1 INNER JOIN current AS T2 ON T2.bioguide_id = T1.bioguide WHERE T2.first_name = 'Sherrod' AND T2.last_name = 'Brown' AND T1.start LIKE '%2005%'",
+    "corrected": "SELECT * FROM (SELECT T1.party FROM `current-terms` AS T1 INNER JOIN current AS T2 ON T2.bioguide_id = T1.bioguide WHERE T2.first_name = 'Sherrod' AND T2.last_name = 'Brown' AND T1.start LIKE '%2005%') AS review_control"
+  },
+  {
+    "id": "control-bird-3657",
+    "identity": "control/bird/3657",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT Name FROM Author WHERE Affiliation = 'University of Illinois Chicago'",
+    "corrected": "SELECT * FROM (SELECT Name FROM Author WHERE Affiliation = 'University of Illinois Chicago') AS review_control"
+  },
+  {
+    "id": "control-bird-3340",
+    "identity": "control/bird/3340",
+    "benchmark": "bird",
+    "schema": "bird/video_games",
+    "split": "test",
+    "original": "SELECT T2.platform_name FROM game_platform AS T1 INNER JOIN platform AS T2 ON T1.platform_id = T2.id ORDER BY T1.release_year ASC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT T2.platform_name FROM game_platform AS T1 INNER JOIN platform AS T2 ON T1.platform_id = T2.id ORDER BY T1.release_year ASC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-bird-3316",
+    "identity": "control/bird/3316",
+    "benchmark": "bird",
+    "schema": "bird/video_games",
+    "split": "test",
+    "original": "SELECT T5.platform_name FROM game_publisher AS T1 INNER JOIN publisher AS T2 ON T1.publisher_id = T2.id INNER JOIN game AS T3 ON T1.game_id = T3.id INNER JOIN game_platform AS T4 ON T1.id = T4.game_publisher_id INNER JOIN platform AS T5 ON T4.platform_id = T5.id WHERE T3.game_name = 'Panzer Tactics' AND T4.release_year = 2007",
+    "corrected": "SELECT * FROM (SELECT T5.platform_name FROM game_publisher AS T1 INNER JOIN publisher AS T2 ON T1.publisher_id = T2.id INNER JOIN game AS T3 ON T1.game_id = T3.id INNER JOIN game_platform AS T4 ON T1.id = T4.game_publisher_id INNER JOIN platform AS T5 ON T4.platform_id = T5.id WHERE T3.game_name = 'Panzer Tactics' AND T4.release_year = 2007) AS review_control"
+  },
+  {
+    "id": "control-bird-4679",
+    "identity": "control/bird/4679",
+    "benchmark": "bird",
+    "schema": "bird/disney",
+    "split": "development",
+    "original": "SELECT CAST(COUNT(CASE WHEN T1.song IS NOT NULL THEN T2.movie_title ELSE NULL END) AS REAL) * 100 / COUNT(T2.movie_title) FROM characters AS T1 INNER JOIN movies_total_gross AS T2 ON T1.movie_title = T2.movie_title",
+    "corrected": "SELECT * FROM (SELECT CAST(COUNT(CASE WHEN T1.song IS NOT NULL THEN T2.movie_title ELSE NULL END) AS REAL) * 100 / COUNT(T2.movie_title) FROM characters AS T1 INNER JOIN movies_total_gross AS T2 ON T1.movie_title = T2.movie_title) AS review_control"
+  },
+  {
+    "id": "control-bird-4647",
+    "identity": "control/bird/4647",
+    "benchmark": "bird",
+    "schema": "bird/disney",
+    "split": "development",
+    "original": "SELECT T1.hero FROM characters AS T1 INNER JOIN movies_total_gross AS T2 ON T2.movie_title = T1.movie_title WHERE T2.genre = 'Adventure' AND T1.release_date = '4-Mar-16'",
+    "corrected": "SELECT * FROM (SELECT T1.hero FROM characters AS T1 INNER JOIN movies_total_gross AS T2 ON T2.movie_title = T1.movie_title WHERE T2.genre = 'Adventure' AND T1.release_date = '4-Mar-16') AS review_control"
+  },
+  {
+    "id": "control-bird-3329",
+    "identity": "control/bird/3329",
+    "benchmark": "bird",
+    "schema": "bird/video_games",
+    "split": "test",
+    "original": "SELECT COUNT(DISTINCT T3.game_id) FROM platform AS T1 INNER JOIN game_platform AS T2 ON T1.id = T2.platform_id INNER JOIN game_publisher AS T3 ON T2.game_publisher_id = T3.id WHERE T1.platform_name = 'X360' AND T2.release_year = 2010",
+    "corrected": "SELECT * FROM (SELECT COUNT(DISTINCT T3.game_id) FROM platform AS T1 INNER JOIN game_platform AS T2 ON T1.id = T2.platform_id INNER JOIN game_publisher AS T3 ON T2.game_publisher_id = T3.id WHERE T1.platform_name = 'X360' AND T2.release_year = 2010) AS review_control"
+  },
+  {
+    "id": "control-bird-2420",
+    "identity": "control/bird/2420",
+    "benchmark": "bird",
+    "schema": "bird/superstore",
+    "split": "test",
+    "original": "SELECT COUNT(T2.`Customer ID`) FROM people AS T1 INNER JOIN central_superstore AS T2 ON T1.`Customer ID` = T2.`Customer ID` WHERE T1.`Customer Name` = 'Corey Roper' AND STRFTIME('%Y', T2.`Ship Date`) = '2015'",
+    "corrected": "SELECT * FROM (SELECT COUNT(T2.`Customer ID`) FROM people AS T1 INNER JOIN central_superstore AS T2 ON T1.`Customer ID` = T2.`Customer ID` WHERE T1.`Customer Name` = 'Corey Roper' AND STRFTIME('%Y', T2.`Ship Date`) = '2015') AS review_control"
+  },
+  {
+    "id": "control-bird-8811",
+    "identity": "control/bird/8811",
+    "benchmark": "bird",
+    "schema": "bird/food_inspection",
+    "split": "test",
+    "original": "SELECT T2.name FROM inspections AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id WHERE T1.score = ( SELECT MIN(score) FROM inspections )",
+    "corrected": "SELECT * FROM (SELECT T2.name FROM inspections AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id WHERE T1.score = ( SELECT MIN(score) FROM inspections )) AS review_control"
+  },
+  {
+    "id": "control-bird-4839",
+    "identity": "control/bird/4839",
+    "benchmark": "bird",
+    "schema": "bird/legislator",
+    "split": "development",
+    "original": "SELECT T2.party, T2.state FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T1.opensecrets_id = 'N00003689' AND T1.thomas_id = 186 GROUP BY T2.party, T2.state",
+    "corrected": "SELECT * FROM (SELECT T2.party, T2.state FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T1.opensecrets_id = 'N00003689' AND T1.thomas_id = 186 GROUP BY T2.party, T2.state) AS review_control"
+  },
+  {
+    "id": "control-bird-8542",
+    "identity": "control/bird/8542",
+    "benchmark": "bird",
+    "schema": "bird/software_company",
+    "split": "development",
+    "original": "SELECT DISTINCT T1.OCCUPATION FROM Customers AS T1 INNER JOIN Demog AS T2 ON T1.GEOID = T2.GEOID WHERE T2.INHABITANTS_K >= 30 AND T2.INHABITANTS_K <= 40",
+    "corrected": "SELECT * FROM (SELECT DISTINCT T1.OCCUPATION FROM Customers AS T1 INNER JOIN Demog AS T2 ON T1.GEOID = T2.GEOID WHERE T2.INHABITANTS_K >= 30 AND T2.INHABITANTS_K <= 40) AS review_control"
+  },
+  {
+    "id": "control-bird-3511",
+    "identity": "control/bird/3511",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT COUNT(T2.Id) FROM Journal AS T1 INNER JOIN Paper AS T2 ON T1.Id = T2.JournalId WHERE T1.FullName = 'Concepts in Magnetic Resonance Part A'",
+    "corrected": "SELECT * FROM (SELECT COUNT(T2.Id) FROM Journal AS T1 INNER JOIN Paper AS T2 ON T1.Id = T2.JournalId WHERE T1.FullName = 'Concepts in Magnetic Resonance Part A') AS review_control"
+  },
+  {
+    "id": "control-bird-4876",
+    "identity": "control/bird/4876",
+    "benchmark": "bird",
+    "schema": "bird/legislator",
+    "split": "development",
+    "original": "SELECT COUNT(T3.district) FROM ( SELECT T2.district FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T1.official_full_name = 'John Conyers, Jr.' GROUP BY T2.district ) T3",
+    "corrected": "SELECT * FROM (SELECT COUNT(T3.district) FROM ( SELECT T2.district FROM current AS T1 INNER JOIN `current-terms` AS T2 ON T1.bioguide_id = T2.bioguide WHERE T1.official_full_name = 'John Conyers, Jr.' GROUP BY T2.district ) T3) AS review_control"
+  },
+  {
+    "id": "control-bird-3549",
+    "identity": "control/bird/3549",
+    "benchmark": "bird",
+    "schema": "bird/authors",
+    "split": "test",
+    "original": "SELECT T2.Name, T1.Id FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T1.Title = 'Inspection resistant memory: Architectural support for security FROM physical examination' AND T2.Affiliation = 'Microsoft Research, USA'",
+    "corrected": "SELECT * FROM (SELECT T2.Name, T1.Id FROM Paper AS T1 INNER JOIN PaperAuthor AS T2 ON T1.Id = T2.PaperId WHERE T1.Title = 'Inspection resistant memory: Architectural support for security FROM physical examination' AND T2.Affiliation = 'Microsoft Research, USA') AS review_control"
+  },
+  {
+    "id": "control-bird-2454",
+    "identity": "control/bird/2454",
+    "benchmark": "bird",
+    "schema": "bird/superstore",
+    "split": "test",
+    "original": "SELECT T2.`Product Name` FROM central_superstore AS T1 INNER JOIN product AS T2 ON T1.`Product ID` = T2.`Product ID` WHERE T2.Region = 'Central' AND STRFTIME('%Y', T1.`Order Date`) = '2016' ORDER BY T1.Profit ASC LIMIT 1",
+    "corrected": "SELECT * FROM (SELECT T2.`Product Name` FROM central_superstore AS T1 INNER JOIN product AS T2 ON T1.`Product ID` = T2.`Product ID` WHERE T2.Region = 'Central' AND STRFTIME('%Y', T1.`Order Date`) = '2016' ORDER BY T1.Profit ASC LIMIT 1) AS review_control"
+  },
+  {
+    "id": "control-bird-8573",
+    "identity": "control/bird/8573",
+    "benchmark": "bird",
+    "schema": "bird/software_company",
+    "split": "development",
+    "original": "SELECT DISTINCT T3.INCOME_K, T2.RESPONSE FROM Customers AS T1 INNER JOIN Mailings1_2 AS T2 ON T1.ID = T2.REFID INNER JOIN Demog AS T3 ON T1.GEOID = T3.GEOID WHERE T1.EDUCATIONNUM > 6 AND T1.SEX = 'Male' AND T1.MARITAL_STATUS = 'Divorced'",
+    "corrected": "SELECT * FROM (SELECT DISTINCT T3.INCOME_K, T2.RESPONSE FROM Customers AS T1 INNER JOIN Mailings1_2 AS T2 ON T1.ID = T2.REFID INNER JOIN Demog AS T3 ON T1.GEOID = T3.GEOID WHERE T1.EDUCATIONNUM > 6 AND T1.SEX = 'Male' AND T1.MARITAL_STATUS = 'Divorced') AS review_control"
+  },
+  {
+    "id": "control-bird-378",
+    "identity": "control/bird/378",
+    "benchmark": "bird",
+    "schema": "bird/retail_complains",
+    "split": "test",
+    "original": "SELECT T2.division, COUNT(T2.division) FROM client AS T1 INNER JOIN district AS T2 ON T1.district_id = T2.district_id GROUP BY T2.division",
+    "corrected": "SELECT * FROM (SELECT T2.division, COUNT(T2.division) FROM client AS T1 INNER JOIN district AS T2 ON T1.district_id = T2.district_id GROUP BY T2.division) AS review_control"
+  }
+]
