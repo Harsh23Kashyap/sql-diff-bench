@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SQL Diff Bench — find the disagreement</title>
+    <meta
+      name="description"
+      content="A constraint-aware SQL witness study and working comparison desk. Explore 455 query pairs, inspect synthetic tables and export reproducible comparisons."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style id="ui-page-styles"></style>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main id="ui-content">
+      <a class="skip" href="#bench">Skip to comparison bench</a>
+      <header>
+        <a class="wordmark" href="./">SQL <span>≠</span> Diff Bench</a>
+        <nav aria-label="Page controls">
+          <button id="theme">Dark theme</button
+          ><button id="text-size">Larger text</button
+          ><button id="edit-open">Edit page</button
+          ><button id="source-open">View source</button>
+        </nav>
+      </header>
+      <section class="opening">
+        <div>
+          <p class="eyebrow">A working experiment in SQL validation</p>
+          <h1>Same question.<br />Different <em>answers.</em></h1>
+          <p class="lead">Find a table that makes two queries disagree.</p>
+          <p>
+            On 244 held-out query pairs, a fixed schedule of edge cases found
+            more differences than uniform generation at sixteen attempts.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#bench"
+              >Inspect a witness <span aria-hidden="true">↘</span></a
+            ><button id="try-sql">Try your SQL</button>
+          </div>
+          <p class="small">
+            An independent extension inspired by SQLDriller. Synthetic inputs;
+            measured SQLite results.
+          </p>
+        </div>
+        <figure class="opening-figure">
+          <div class="figure-label">
+            A saved disagreement <span>6 rows / 3 tables</span>
+          </div>
+          <svg
+            viewBox="0 0 480 280"
+            role="img"
+            aria-labelledby="flow-title flow-desc"
+          >
+            <title id="flow-title">One input database, two query results</title>
+            <desc id="flow-desc">
+              A schematic replay of saved input tables passing through two
+              queries. The two result bags differ. This is not row-level
+              lineage.
+            </desc>
+            <g class="diagram-grid" fill="none" stroke="currentColor">
+              <path
+                d="M35 55h130v110H35zM35 83h130M35 111h130M35 139h130M78 55v110M121 55v110"
+              />
+              <path d="M165 110h50v-50h70M215 110v100h70" stroke-width="2" />
+              <rect x="285" y="32" width="155" height="56" rx="2" />
+              <rect x="285" y="182" width="155" height="56" rx="2" />
+            </g>
+            <g fill="currentColor"></g>
+            <g class="signal">
+              <circle cx="215" cy="110" r="7" fill="currentColor" />
+            </g>
+            <path
+              d="M365 94v22m0 44v16"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+
+            <path
+              d="M345 135h34m-34 16h34m-7-27-18 39M302 48h50m-50 16h90m-90 135h50m-50 16h90"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+            />
+          </svg>
+          <figcaption id="flow-step">
+            Tables → original &amp; corrected queries → different result bags.
+          </figcaption>
+          <div class="actions compact">
+            <button id="play">Play replay</button
+            ><button id="next-step">Next step</button
+            ><button id="reset-flow">Reset</button>
+          </div>
+        </figure>
+      </section>
+      <section class="finding" aria-label="Measured finding">
+        <div>
+          <strong>+6.94<span> pp</span></strong>
+          <p>more differences found at 16 attempts</p>
+        </div>
+        <div>
+          <strong>4.25–9.90<span> pp</span></strong>
+          <p>95% paired schema-bootstrap interval</p>
+        </div>
+        <p>
+          Uniform wins at budgets 1 and 2. The schedule wins at 4, 8 and 16.
+          This does not prove which query matches the question.
+        </p>
+      </section>
+      <section id="bench" aria-labelledby="bench-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 / The comparison bench</p>
+            <h2 id="bench-title" tabindex="-1">
+              Look at the actual difference.
+            </h2>
+          </div>
+          <button id="export" disabled>Export this comparison ↓</button>
+        </div>
+        <p id="status" role="status">Loading the saved illustration…</p>
+        <button id="retry" hidden>Retry loading</button>
+        <h3 id="question"></h3>
+        <p id="case-meta" class="small"></p>
+        <div class="bench-controls">
+          <fieldset>
+            <legend>Generation method</legend>
+            <div class="segments">
+              <button data-arm="uniform" aria-pressed="false">Uniform</button
+              ><button data-arm="scheduled" aria-pressed="true">
+                Edge-case schedule
+              </button>
+            </div>
+          </fieldset>
+          <label>Seed replicate<select id="replicate"></select></label
+          ><label>Attempt<select id="attempt"></select></label
+          ><button id="first">Go to first witness</button>
+        </div>
+        <p id="attempt-status" role="status"></p>
+        <details id="input-tables">
+          <summary>Inspect generated input tables</summary>
+          <div id="tables"></div>
+        </details>
+        <div class="query-lanes">
+          <article>
+            <h3>Original query</h3>
+            <button data-copy="original">Copy SQL</button>
+            <pre id="original-sql"></pre>
+            <div id="original-output"></div>
+          </article>
+          <article>
+            <h3>Author-corrected query</h3>
+            <button data-copy="corrected">Copy SQL</button>
+            <pre id="corrected-sql"></pre>
+            <div id="corrected-output"></div>
+          </article>
+        </div>
+        <p class="small">
+          Bag comparison preserves duplicate rows, column order and SQL NULL. A
+          witness shows disagreement on this generated database; it does not
+          settle natural-language intent.
+        </p>
+      </section>
+      <details id="scratch">
+        <summary>
+          <span>02 / Your SQL scratchpad</span
+          ><span>Local computation, separate from the study</span>
+        </summary>
+        <p>
+          Edit the queries against the saved input. Nothing is sent to a server.
+          Browser SQLite 3.54.1 differs from the study’s native SQLite 3.53.4.
+        </p>
+        <button id="start-scratch">Start scratchpad</button>
+        <div id="scratch-controls" hidden>
+          <div class="query-lanes">
+            <label
+              >Original SQL<textarea
+                id="scratch-original"
+                spellcheck="false"
+              ></textarea></label
+            ><label
+              >Corrected SQL<textarea
+                id="scratch-corrected"
+                spellcheck="false"
+              ></textarea>
+            </label>
+          </div>
+          <details>
+            <summary>Choose input rows</summary>
+            <p>
+              Dropping a parent row can violate a foreign key. The local engine
+              checks integrity before execution.
+            </p>
+            <div id="scratch-rows"></div>
+          </details>
+          <button id="scratch-export">Export your scratchpad input</button
+          ><button id="run-scratch">Run both queries</button
+          ><button id="reset-scratch">Reset to saved queries</button
+          ><button id="cancel-scratch">Cancel computation</button>
+          <p id="scratch-status" role="status"></p>
+          <div class="query-lanes" id="scratch-results"></div>
+        </div>
+      </details>
+      <details id="all-cases">
+        <summary>
+          <span>03 / All 455 query pairs</span
+          ><span>Search the complete registered cohort</span>
+        </summary>
+        <label
+          >Find a case<input
+            id="search"
+            type="search"
+            placeholder="Question, schema or case ID"
+        /></label>
+        <p id="search-count" role="status"></p>
+        <button id="retry-index" hidden>Retry case index and chart</button>
+        <div id="case-list"></div>
+        <button id="more-cases">Show 30 more</button>
+      </details>
+      <section class="curve-section">
+        <div>
+          <p class="eyebrow">04 / The budget matters</p>
+          <h2>More attempts change the winner.</h2>
+          <p>
+            Mean discovery rate across ten held-out schemas. Every seed
+            contributes; unsupported cases are retained as zero.
+          </p>
+        </div>
+        <figure>
+          <div id="curve"></div>
+          <figcaption>● Uniform &nbsp; ◆ Edge-case schedule</figcaption>
+        </figure>
+        <details>
+          <summary>Exact values and study checks</summary>
+          <div id="curve-table"></div>
+          <p>
+            455 corrected pairs, 20 source schemas, eight replicates and 16
+            attempt slots per method. Primary evaluation: 244 pairs across ten
+            held-out schemas. All 519 records, including 64 equivalent-wrapper
+            controls, passed independent validation and a fresh reproduction.
+          </p>
+          <p>
+            58 control cases were evaluated over 12,104 executed attempts, with
+            zero false witnesses. Three source schemas had unsupported SQLite
+            foreign keys; their 85 corrected pairs remain in the development
+            cohort with zero discovery.
+          </p>
+          <p>
+            Successful scheduled attempts used 8.23 rows on average versus 6.96
+            for uniform. This study does not show smaller witnesses. The
+            matched-completed-query secondary comparison was +5.81 pp.
+          </p>
+        </details>
+      </section>
+      <details>
+        <summary>
+          <span>05 / Methods, sources &amp; reproduction</span
+          ><span>What was tested, and what was not</span>
+        </summary>
+        <p>
+          This adapts one SQLDriller subproblem: generating constraint-valid
+          databases that distinguish an original query from its author-corrected
+          counterpart. It does not reproduce the complete text-to-SQL system or
+          its accuracy claims.
+        </p>
+        <p>
+          The schedule uses sixteen fixed shapes, including empty tables,
+          duplicates, NULLs and literal-neighbor values. Inputs, protocol and
+          runtime checks were frozen before outcomes. The first-run records
+          remain unchanged.
+        </p>
+        <p>
+          The six-row opening example was selected after the run for
+          presentation. The full case browser includes negative, invalid and
+          unsupported attempts.
+        </p>
+        <p>
+          <a href="https://haoran-ding.github.io/assets/pdf/sqldriller.pdf"
+            >Read the SQLDriller paper</a
+          >
+          ·
+          <a
+            href="https://github.com/SJTU-IPADS/SQLDriller/tree/651401923af77db68f7f32b060f57da1b8e1e444"
+            >Pinned author artifact</a
+          >
+          ·
+          <a href="https://github.com/Harsh23Kashyap/sql-diff-bench"
+            >Code, protocol and first-run records</a
+          >
+        </p>
+        <pre>
+python3 -m unittest discover -s tests
+python3 validate_witnesses.py
+python3 review.py check your-comparison.json --replay</pre
+        >
+        <p>
+          Derived data:
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA 4.0</a
+          >, attributed to SQLDriller’s authors and the Spider and BIRD dataset
+          authors. Browser computation uses sql.js under MIT. See the
+          repository’s third-party notices.
+        </p>
+      </details>
+      <footer>
+        <p>
+          Built by Harsh Kashyap ·
+          <a href="mailto:harsh.kashyap2001@gmail.com">Get in touch</a>
+        </p>
+        <p class="small">
+          An independent study, not an author-endorsed result.
+        </p>
+      </footer>
+    </main>
+    <!--EDITOR-->
+  </body>
+</html>
