@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "query_pairs": 455,
+  "controls": 64,
+  "case_records": 519,
+  "all_candidate_databases_reconstructed": true,
+  "query_outcomes_reexecuted": true,
+  "all_discoveries_and_metrics_reconstructed": true,
+  "scope": "Independent runtime/constraint/result/statistics reconstruction; deterministic generator replay is separate."
+}
