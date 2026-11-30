@@ -623,3 +623,11 @@ body {
     margin-top: 8px;
   }
 }
+.skip {
+  top: 0;
+  transform: translateY(-150%);
+}
+.skip:focus {
+  top: 10px;
+  transform: translateY(0);
+}
