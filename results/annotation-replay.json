@@ -1,0 +1,153 @@
+{
+  "scope": "Released annotation replay, not fresh SQLDriller inference, independent human adjudication or model retraining.",
+  "native_source_sha256": "823ff481ca1a0b28b4edd816c7f9f75ab5ae3e583aef4abd08df2f9bfc3678bd",
+  "datasets": {
+    "spider": {
+      "input_sha256": "c502bfe3de8d4e29a7150919f9318129e11ec4e3c63c9d9523e2fd41e5d7b111",
+      "rows": 500,
+      "annotated_corrections": 183,
+      "correction_rate": 0.366,
+      "difficulty": {
+        "easy": {
+          "corrected": 19,
+          "total": 145
+        },
+        "extra": {
+          "corrected": 27,
+          "total": 42
+        },
+        "hard": {
+          "corrected": 53,
+          "total": 93
+        },
+        "medium": {
+          "corrected": 84,
+          "total": 220
+        }
+      },
+      "schemas": {
+        "allergy_1": {
+          "corrected": 8,
+          "total": 61
+        },
+        "bike_1": {
+          "corrected": 49,
+          "total": 104
+        },
+        "book_2": {
+          "corrected": 6,
+          "total": 21
+        },
+        "department_management": {
+          "corrected": 4,
+          "total": 16
+        },
+        "farm": {
+          "corrected": 8,
+          "total": 40
+        },
+        "flight_1": {
+          "corrected": 38,
+          "total": 96
+        },
+        "musical": {
+          "corrected": 10,
+          "total": 40
+        },
+        "product_catalog": {
+          "corrected": 24,
+          "total": 42
+        },
+        "student_assessment": {
+          "corrected": 27,
+          "total": 53
+        },
+        "twitter_1": {
+          "corrected": 9,
+          "total": 27
+        }
+      },
+      "native_helper_matches": true,
+      "paper_table1_counts_match": {
+        "easy": true,
+        "medium": true,
+        "hard": true,
+        "extra": true
+      }
+    },
+    "bird": {
+      "input_sha256": "fa93ad8f4bfaa8035c578380f91813aeaf95fc06cd9955222b94c12951f4ca88",
+      "rows": 500,
+      "annotated_corrections": 272,
+      "correction_rate": 0.544,
+      "difficulty": {
+        "easy": {
+          "corrected": 2,
+          "total": 3
+        },
+        "extra": {
+          "corrected": 99,
+          "total": 116
+        },
+        "hard": {
+          "corrected": 52,
+          "total": 83
+        },
+        "medium": {
+          "corrected": 119,
+          "total": 298
+        }
+      },
+      "schemas": {
+        "authors": {
+          "corrected": 23,
+          "total": 50
+        },
+        "college_completion": {
+          "corrected": 41,
+          "total": 50
+        },
+        "disney": {
+          "corrected": 18,
+          "total": 50
+        },
+        "food_inspection": {
+          "corrected": 28,
+          "total": 50
+        },
+        "hockey": {
+          "corrected": 24,
+          "total": 50
+        },
+        "legislator": {
+          "corrected": 20,
+          "total": 50
+        },
+        "retail_complains": {
+          "corrected": 27,
+          "total": 50
+        },
+        "software_company": {
+          "corrected": 23,
+          "total": 50
+        },
+        "superstore": {
+          "corrected": 42,
+          "total": 50
+        },
+        "video_games": {
+          "corrected": 26,
+          "total": 50
+        }
+      },
+      "native_helper_matches": true,
+      "paper_table1_counts_match": {
+        "easy": true,
+        "medium": true,
+        "hard": true,
+        "extra": true
+      }
+    }
+  },
+  "passed": true
+}
