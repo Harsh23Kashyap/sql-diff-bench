@@ -1,0 +1,11 @@
+# SQL Diff Bench — source intake
+
+The planned direction is counterexample generation for SQL validation, grounded in *Automated Validating and Fixing of Text-to-SQL Translation with Execution Consistency* (SIGMOD2025, DOI10.1145/3725271), coauthored by Jinyang Li. The author-hosted 28-page PDF is acquired with SHA25682bd0acc6bbfe5716200a2705d1555c0cb386f0f99714859b2dd63cbcf344117. Reading is partial: physical text lines1–260 of1654; figures and remaining source are not yet fully read.
+
+The author artifact is SJTU-IPADS/SQLDriller at commit651401923af77db68f7f32b060f57da1b8e1e444. Its complete Git tree inventory has795blobs and is not truncated. No dependency driver or SQL benchmark has been executed. License details and selected implementation paths still require direct reading before reuse.
+
+The archived project card mixes unrelated source leads: arXiv2504.05419 is the coauthored hidden-state self-verification paper, not SQLDriller; arXiv2312.05516 concerns Pensieve. Preserve those leads as history, but ground this project in the verified SQLDriller DOI and author artifact. The official publication page confirms authorship. No application submission, SOP mention, prior contact, available position or unpaid-work eligibility is inferred.
+
+The initial reading establishes execution consistency as a necessary rather than sufficient condition. SQLDriller uses candidate SQL differences and solver-generated databases, then asks a language model to execute the natural-language intent. Witnessing two SQL queries disagree does not by itself establish which interpretation of the natural-language question is correct. The future application must keep these claims distinct.
+
+A proposed extension is a constraint-aware database witness scheduler under equal execution budget, with explicit NULL, duplicate, empty and tie cases. This is not yet an experimental protocol: first read the full paper and relevant artifact, verify licenses and identify released comparable query pairs, semantics and constraints. A useful UI would show concrete input tables, both executed results and row-level differences, with a checked witness export. No benefit is assumed before measurement. No second model job is started while Rajesh's collection uses local resources.

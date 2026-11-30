@@ -1,0 +1,8 @@
+analysis/
+papers/
+sources/
+.venv/
+__pycache__/
+*.pyc
+/dist/
+website/qa/
