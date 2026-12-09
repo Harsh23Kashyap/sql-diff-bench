@@ -32,6 +32,8 @@ jobs:
       - name: Assemble saved evidence website
         run: python -c 'import runpy; runpy.run_path("website/build.py")["release"]()'
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d
+      - name: Edit interface copy without changing saved records
+        run: python3 presentation/copy_edit.py dist
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         with:
           path: dist
