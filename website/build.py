@@ -73,10 +73,11 @@ def release():
     target=ROOT/'dist'
     if target.exists():shutil.rmtree(target)
     target.mkdir()
-    for name in ('index.html','app.js','style.css','scratch-worker.js','BROWSER_NOTICES.md'):
+    for name in ('index.html','app.js','style.css','scratch-worker.js','BROWSER_NOTICES.md','favicon.svg'):
         shutil.copy2(ROOT/'website'/name,target/name)
     for name in ('data','fonts','vendor'):shutil.copytree(ROOT/'website'/name,target/name)
     page=(target/'index.html').read_text().replace('<!--EDITOR-->',(ROOT/'website/editor.html').read_text())
+    page=page.replace('<link rel=\"stylesheet\" href=\"style.css\" />','<link rel=\"icon\" type=\"image/svg+xml\" href=\"favicon.svg\" />\n    <link rel=\"stylesheet\" href=\"style.css\" />')
     (target/'index.html').write_text(page)
     (target/'.nojekyll').touch()
     (target/'404.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found — SQL Diff Bench</title><h1>That page is not here.</h1><p><a href="./">Return to SQL Diff Bench</a></p></html>')
