@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 import argparse, hashlib, json, re
 
 REPLACEMENTS = {
+    'Find a table that makes two queries disagree.': 'Inspect a small table where two queries return different rows or different counts of the same row.',
     'What it set out to do.': 'Research question.',
     'Method in plain terms.': 'Method.',
     'What this application can establish': 'What the results show',
