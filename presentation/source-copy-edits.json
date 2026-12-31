@@ -1,5 +1,12 @@
 {
   "baseline": "082cac9a6b9b79b691ac97c7875306dfe3fbae27",
   "workflow": ".github/workflows/pages.yml",
-  "files": {}
+  "files": {
+    "README.md": {
+      "before": "fbaebde2ae1450498e2a20c65fe33d64bdbd797075a4c810f712e2140613e9ad",
+      "after": "58ed610989cbaf7bc9ca6779519519b8f56530d3ad4ddc436b23a422ac1ca3e9",
+      "website_navigation": "[Study website](https://harsh23kashyap.github.io/sql-diff-bench/)",
+      "before_navigation": "fbaebde2ae1450498e2a20c65fe33d64bdbd797075a4c810f712e2140613e9ad"
+    }
+  }
 }
