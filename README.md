@@ -1,5 +1,7 @@
 # SQL Diff Bench
 
+[Study website](https://harsh23kashyap.github.io/sql-diff-bench/)
+
 Find a small generated database on which two SQL queries return different result bags. This independent study extends one database-generation subproblem from [SQLDriller](https://haoran-ding.github.io/assets/pdf/sqldriller.pdf), rather than reproducing the complete text-to-SQL system.
 
 On 244 corrected query pairs across ten held-out schemas, a fixed edge-case schedule improved schema-macro discovery by **6.94 percentage points** at sixteen attempt slots, with a paired 95% bootstrap interval of **4.25–9.90 pp**. Uniform generation did better at one and two attempts. The schedule did not produce smaller witnesses on average.
