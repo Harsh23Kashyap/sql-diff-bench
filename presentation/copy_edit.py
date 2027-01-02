@@ -61,12 +61,30 @@ class CopyEditor(HTMLParser):
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
+def readable_phone_curve(html):
+    if 'id="curve"' not in html or 'id="phone-curve-axis-labels"' in html:
+        return html
+    style = """
+<style id="phone-curve-axis-labels">
+@media (max-width: 600px) {
+  #curve svg text { font-size: 24px; }
+  #curve svg text:not([text-anchor]) {
+    text-anchor: end;
+    transform: translateX(45px);
+  }
+  #curve svg text:nth-of-type(1) { transform: translate(45px, -4px); }
+}
+</style>
+"""
+    return html.replace('</head>', style + '</head>', 1)
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
     changes=[]
     for path in sorted(root.rglob('*.html')):
-        old=path.read_text();new=CopyEditor(old).edited()
+        old=path.read_text();new=readable_phone_curve(CopyEditor(old).edited())
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
